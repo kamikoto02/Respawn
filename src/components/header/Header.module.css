@@ -1,0 +1,35 @@
+.header {
+    background-color: #FFFFFF;
+    padding: 10px 0;
+    box-shadow: 2px 2px 5px 0px rgba(0,0,0,0.75);
+}
+.container {
+    width: 1080px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    align-items: center;
+}
+.container img {
+    width: 150px;
+    height: 52px;
+}
+.navigation {
+    display: flex;
+    width: 300px;
+    justify-content: space-between;
+}
+.navigation li {
+    list-style: none;
+    font-size: 23px;
+    cursor: pointer;
+    color: #10253A;
+    transition: 0.2s ease-in-out;
+}
+.navigation li:hover {
+    opacity: 0.6;
+}
+.navigation li:active {
+    opacity: 0.9;
+    scale: 0.9;
+}
