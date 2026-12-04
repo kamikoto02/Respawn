@@ -14,7 +14,7 @@ const Banner = () => {
                     <button>Meld deg</button>
                 </div>
             </div>
-            <img src={img} alt="image"/>
+            <img src={img} alt=""/>
         </div>
     );
 };
